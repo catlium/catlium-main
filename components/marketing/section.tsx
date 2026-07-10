@@ -10,9 +10,9 @@ export function Section({ id, className, children }: SectionProps) {
   return (
     <section
       id={id}
-      className={cn("relative overflow-hidden py-24 lg:py-32", className)}
+      className={cn("relative overflow-hidden py-24 md:py-32", className)}
     >
-      <div className="container-width">{children}</div>
+      <div className="container-width relative z-10">{children}</div>
     </section>
   )
 }

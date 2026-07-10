@@ -3,7 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google"
 
 import "./globals.css"
 
-import { Navbar } from "@/components/layout/navbar"
+import { SmoothScroll } from "@/components/animation"
+import { Navbar } from "@/components/layout/navbar/navbar"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,7 +33,7 @@ export default function RootLayout({
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <Navbar />
 
-        {children}
+        <SmoothScroll>{children}</SmoothScroll>
       </body>
     </html>
   )

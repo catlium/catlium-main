@@ -1,3 +1,6 @@
+import { Badge } from "./badge"
+import { Heading } from "./heading"
+
 interface SectionHeaderProps {
   badge: string
   title: string
@@ -10,18 +13,10 @@ export function SectionHeader({
   description,
 }: SectionHeaderProps) {
   return (
-    <div className="mx-auto max-w-3xl text-center">
-      <span className="inline-flex rounded-full border border-primary/20 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
-        {badge}
-      </span>
+    <div className="mx-auto max-w-4xl space-y-8 text-center">
+      <Badge>{badge}</Badge>
 
-      <h2 className="mt-6 text-4xl font-bold tracking-tight lg:text-5xl">
-        {title}
-      </h2>
-
-      <p className="mt-6 text-lg leading-8 text-muted-foreground">
-        {description}
-      </p>
+      <Heading centered title={title} description={description} />
     </div>
   )
 }

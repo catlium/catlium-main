@@ -10,23 +10,27 @@ export const siteConfig = {
 
   navigation: [
     {
-      label: "Services",
-      href: "#services",
+      title: "Home",
+      href: "#home",
     },
     {
-      label: "About",
+      title: "About",
       href: "#about",
     },
     {
-      label: "Work",
+      title: "Services",
+      href: "#services",
+    },
+    {
+      title: "Work",
       href: "#work",
     },
     {
-      label: "Team",
+      title: "Team",
       href: "#team",
     },
     {
-      label: "Contact",
+      title: "Contact",
       href: "#contact",
     },
   ],

@@ -1,17 +1,16 @@
 import { cn } from "@/lib/utils"
 
-interface SiteContainerProps {
-  children: React.ReactNode
-  className?: string
-}
+interface SiteContainerProps extends React.HTMLAttributes<HTMLDivElement> {}
 
-export function SiteContainer({ children, className }: SiteContainerProps) {
+export function SiteContainer({
+  className,
+  children,
+  ...props
+}: SiteContainerProps) {
   return (
     <div
-      className={cn(
-        "mx-auto w-full max-w-7xl px-6 md:px-8 lg:px-10",
-        className
-      )}
+      {...props}
+      className={cn("mx-auto w-full max-w-7xl px-6 lg:px-8", className)}
     >
       {children}
     </div>

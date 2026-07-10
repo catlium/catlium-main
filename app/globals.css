@@ -166,3 +166,15 @@
   }
 
 }
+
+@layer utilities {
+  .navbar-transition {
+    transition:
+      max-width 0.45s ease,
+      border-radius 0.45s ease,
+      background-color 0.45s ease,
+      backdrop-filter 0.45s ease,
+      box-shadow 0.45s ease,
+      padding 0.45s ease;
+  }
+}
