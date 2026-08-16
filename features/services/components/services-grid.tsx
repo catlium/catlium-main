@@ -8,7 +8,7 @@ export function ServicesGrid() {
     <div className="mt-20 grid gap-6 lg:grid-cols-4">
       <ServiceCard featured service={featured} />
       {others.map((service) => (
-        <ServiceCard service={service} />
+        <ServiceCard key={service.slug} service={service} />
       ))}
     </div>
   )

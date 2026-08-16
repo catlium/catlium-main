@@ -41,8 +41,12 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
           </Link>
         ))}
 
-        <Button size="lg" className="mt-12 h-14 rounded-full">
-          Start a Project
+        <Button
+          size="lg"
+          className="mt-12 h-14 rounded-full"
+          render={<Link href="/contact" />}
+        >
+          Let&apos;s Talk
         </Button>
       </nav>
     </div>

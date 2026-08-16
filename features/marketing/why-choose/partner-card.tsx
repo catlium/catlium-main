@@ -47,7 +47,7 @@ export function PartnerCard({
 
           <ArrowRight className="size-5" />
 
-          <span>We'll handle the technology</span>
+          <span>We&apos;ll handle the technology</span>
         </div>
       </div>
     </GlassCard>

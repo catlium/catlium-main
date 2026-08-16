@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils"
 
-interface SiteContainerProps extends React.HTMLAttributes<HTMLDivElement> {}
+type SiteContainerProps = React.HTMLAttributes<HTMLDivElement>
 
 export function SiteContainer({
   className,

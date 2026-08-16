@@ -20,6 +20,18 @@ export function Footer() {
             </p>
           </div>
 
+          <div className="flex gap-6">
+            {siteConfig.navigation.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="text-sm text-muted-foreground transition-colors hover:text-foreground"
+              >
+                {item.title}
+              </Link>
+            ))}
+          </div>
+
           <div className="flex gap-5">
             {siteConfig.socialLinks.map((social) => (
               <Link

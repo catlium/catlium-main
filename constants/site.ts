@@ -3,7 +3,10 @@ export const siteConfig = {
 
   fullName: "CatLium Consultancy",
 
-  tagline: "Catalyzing Business Growth Through Technology",
+  tagline: "Catalyst for business",
+
+  // TODO: replace with the production domain before launch
+  siteUrl: "https://example.com",
 
   description:
     "CatLium helps businesses and organizations grow through modern websites, custom web applications, digital solutions, SEO, creative content, and technology consulting.",
@@ -11,27 +14,23 @@ export const siteConfig = {
   navigation: [
     {
       title: "Home",
-      href: "#home",
-    },
-    {
-      title: "About",
-      href: "#about",
+      href: "/",
     },
     {
       title: "Services",
-      href: "#services",
+      href: "/services",
     },
     {
       title: "Work",
-      href: "#work",
+      href: "/work",
     },
     {
-      title: "Team",
-      href: "#team",
+      title: "About",
+      href: "/about",
     },
     {
       title: "Contact",
-      href: "#contact",
+      href: "/contact",
     },
   ],
 

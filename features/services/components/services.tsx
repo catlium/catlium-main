@@ -1,11 +1,17 @@
+import { cn } from "@/lib/utils"
+
 import { Section } from "@/components/marketing/section"
 import { SectionHeader } from "@/components/marketing/section-header"
 
 import { ServicesGrid } from "./services-grid"
 
-export function Services() {
+interface ServicesProps {
+  className?: string
+}
+
+export function Services({ className }: ServicesProps) {
   return (
-    <Section id="services">
+    <Section id="services" className={cn(className)}>
       <SectionHeader
         badge="Our Services"
         title="Digital Solutions That Help You Grow"

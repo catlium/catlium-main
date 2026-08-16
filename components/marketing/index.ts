@@ -4,6 +4,7 @@ export * from "./background-grid"
 export * from "./background-noise"
 
 export * from "./badge"
+export * from "./cta-banner"
 export * from "./glass-card"
 export * from "./heading"
 export * from "./section"

@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 import { ArrowUpRight } from "lucide-react"
 
 import { cn } from "@/lib/utils"
@@ -19,6 +21,12 @@ export function ServiceCard({ service, featured = false }: ServiceCardProps) {
         featured ? "p-10 lg:col-span-2 lg:row-span-2" : "p-8"
       )}
     >
+      <Link
+        href={`/services/${service.slug}`}
+        className="absolute inset-0 z-20"
+        aria-label={service.title}
+      />
+
       <div className="absolute inset-0 bg-linear-to-br from-primary/5 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
       <div className="relative z-10 flex h-full flex-col">

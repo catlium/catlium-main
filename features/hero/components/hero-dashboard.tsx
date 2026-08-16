@@ -2,7 +2,10 @@ import { Code2, Globe, Rocket } from "lucide-react"
 
 export function HeroDashboard() {
   return (
-    <div className="hero-dashboard relative mx-auto w-full max-w-xl">
+    <div
+      data-animate="image"
+      className="hero-dashboard relative mx-auto w-full max-w-xl"
+    >
       <div className="glass rounded-3xl p-6 shadow-2xl">
         <div className="mb-6 flex items-center justify-between">
           <div className="flex gap-2">

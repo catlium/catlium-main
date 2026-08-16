@@ -2,25 +2,35 @@
 
 import { useEffect, useState } from "react"
 
-import { getLenis } from "@/lib/lenis"
+import { getLenis, onLenisReady } from "@/lib/lenis"
 
 export function useNavbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
   useEffect(() => {
-    const lenis = getLenis()
-
-    if (!lenis) return
+    let dispose: (() => void) | undefined
 
     const handleScroll = ({ scroll }: { scroll: number }) => {
       setScrolled(scroll > 80)
     }
 
-    lenis.on("scroll", handleScroll)
+    const lenis = getLenis()
+
+    if (lenis) {
+      lenis.on("scroll", handleScroll)
+
+      dispose = () => lenis.off("scroll", handleScroll)
+    } else {
+      dispose = onLenisReady((readyLenis) => {
+        readyLenis.on("scroll", handleScroll)
+
+        dispose = () => readyLenis.off("scroll", handleScroll)
+      })
+    }
 
     return () => {
-      lenis.off("scroll", handleScroll)
+      dispose?.()
     }
   }, [])
 

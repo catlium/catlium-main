@@ -97,15 +97,15 @@ export function Hero() {
               className="hero-actions mt-8 flex flex-wrap gap-4"
             >
               <Link
-                href="#contact"
+                href="/contact"
                 className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 font-medium text-primary-foreground"
               >
-                Start Your Project
+                Let&apos;s Talk
                 <ArrowRight size={18} />
               </Link>
 
               <Link
-                href="#services"
+                href="/services"
                 className="rounded-xl border px-6 py-3 font-medium"
               >
                 Explore Services

@@ -10,7 +10,7 @@ export function Logo() {
       <div>
         <p className="text-xl font-black">CatLium</p>
 
-        <p className="text-xs text-muted-foreground">Catalyst for Growth</p>
+        <p className="text-xs text-muted-foreground">Catalyst for business</p>
       </div>
     </Link>
   )

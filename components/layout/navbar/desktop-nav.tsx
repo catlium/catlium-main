@@ -1,3 +1,5 @@
+import Link from "next/link"
+
 import { Button } from "@/components/ui/button"
 import { siteConfig } from "@/constants/site"
 
@@ -12,8 +14,12 @@ export function DesktopNav() {
         ))}
       </nav>
 
-      <Button size="lg" className="rounded-full px-6">
-        Start a Project
+      <Button
+        size="lg"
+        className="rounded-full px-6"
+        render={<Link href="/contact" />}
+      >
+        Let&apos;s Talk
       </Button>
     </div>
   )
