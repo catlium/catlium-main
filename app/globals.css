@@ -170,6 +170,7 @@
 @layer utilities {
   .navbar-transition {
     transition:
+      width 0.45s ease,
       max-width 0.45s ease,
       border-radius 0.45s ease,
       background-color 0.45s ease,

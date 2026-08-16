@@ -53,7 +53,7 @@ export function Navbar() {
             {/* Glass Overlay */}
             <div
               className={cn(
-                "rounded-inherit pointer-events-none absolute inset-0",
+                "pointer-events-none absolute inset-0 rounded-full",
                 scrolled && "bg-gradient-to-b from-white/10 to-white/5"
               )}
             />
