@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next"
 
 import { siteConfig } from "@/constants/site"
 import { services } from "@/features/services/data"
+import { teamMembers } from "@/features/team/data"
 import { projects } from "@/features/work/data"
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -24,5 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
   }))
 
-  return [...staticRoutes, ...serviceRoutes, ...workRoutes]
+  const teamRoutes = teamMembers.map((member) => ({
+    url: `${baseUrl}/team/${member.slug}`,
+    lastModified: new Date(),
+  }))
+
+  return [...staticRoutes, ...serviceRoutes, ...workRoutes, ...teamRoutes]
 }

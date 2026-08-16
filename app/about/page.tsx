@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { CtaBanner } from "@/components/marketing"
 import { HowWeWork, Story, WhoWeHelp } from "@/features/about"
 import { WhyChoose } from "@/features/marketing/why-choose"
+import { TeamGrid } from "@/features/team"
 import { Technologies } from "@/features/technologies"
 
 export const metadata: Metadata = {
@@ -21,6 +22,8 @@ export default function AboutPage() {
       <WhoWeHelp />
 
       <WhyChoose />
+
+      <TeamGrid />
 
       <Technologies />
 
