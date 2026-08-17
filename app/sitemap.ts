@@ -8,12 +8,17 @@ import { projects } from "@/features/work/data"
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl
 
-  const staticRoutes = ["", "/services", "/work", "/about", "/contact"].map(
-    (route) => ({
-      url: `${baseUrl}${route}`,
-      lastModified: new Date(),
-    })
-  )
+  const staticRoutes = [
+    "",
+    "/services",
+    "/work",
+    "/about",
+    "/faq",
+    "/contact",
+  ].map((route) => ({
+    url: `${baseUrl}${route}`,
+    lastModified: new Date(),
+  }))
 
   const serviceRoutes = services.map((service) => ({
     url: `${baseUrl}/services/${service.slug}`,

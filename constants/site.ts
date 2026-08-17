@@ -5,8 +5,7 @@ export const siteConfig = {
 
   tagline: "Catalyst for business",
 
-  // TODO: replace with the production domain before launch
-  siteUrl: "https://example.com",
+  siteUrl: "https://catlium.in",
 
   description:
     "CatLium helps businesses and organizations grow through modern websites, custom web applications, digital solutions, SEO, creative content, and technology consulting.",
@@ -27,6 +26,10 @@ export const siteConfig = {
     {
       title: "About",
       href: "/about",
+    },
+    {
+      title: "FAQ",
+      href: "/faq",
     },
     {
       title: "Contact",

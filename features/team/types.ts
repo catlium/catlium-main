@@ -6,12 +6,20 @@ export interface TeamMember {
   summary: string
   bio: string[]
   skillGroups: SkillGroup[]
+  projects?: TeamProject[]
   socials: SocialLink[]
 }
 
 export interface SkillGroup {
   title: string
   items: string[]
+}
+
+export interface TeamProject {
+  title: string
+  category?: string
+  description?: string
+  technologies?: string[]
 }
 
 export interface SocialLink {

@@ -88,6 +88,413 @@ export const teamMembers: TeamMember[] = [
       { label: "Personal Email", href: "mailto:ashifshaikh9a@gmail.com" },
     ],
   },
+
+  {
+    slug: "shaikh-farhan",
+
+    name: "Shaikh Farhan",
+
+    role: "Co-Founder",
+
+    additionalRole: "Technology & Software Developer",
+
+    summary:
+      "Multidisciplinary technology professional and Co-Founder of CatLium, working across software development, AI/ML, IoT, embedded systems, business operations, documentation, and practical technology solutions.",
+
+    bio: [
+      "Shaikh Farhan is a Co-Founder of CatLium and a multidisciplinary technology professional with experience spanning software development, AI/ML, IoT, electronics, documentation, business operations, and real-world professional environments.",
+      "Alongside his technology work, Farhan has been working in a law-firm environment since 2022, gaining practical exposure to legal work, documentation, professional communication, research, administrative processes, and understanding how businesses and professional systems operate.",
+      "His technical work covers software and web development, backend systems, AI/ML, computer vision, IoT, embedded systems, electronics, and hardware-software integration. He has worked with technologies including Python, JavaScript, TypeScript, React, Node.js, Express, MongoDB, PyTorch, Scikit-learn, Arduino, ESP32, Raspberry Pi, MQTT, Docker, Git, and Figma.",
+      "His AI/ML experience includes computer vision, image classification, CNNs, EfficientNet, transfer learning, dataset preparation, data augmentation, model training, evaluation metrics, GPU acceleration, CUDA, and PyTorch. He has worked on practical vehicle-classification problems involving Cars, Trucks, and unknown objects.",
+      "Farhan also works across IoT and embedded systems, including Arduino, ESP32, NodeMCU, Raspberry Pi, sensors, motors, GSM communication, MQTT, Wi-Fi, and hardware-software integration.",
+      "His non-technical experience in legal documentation, research, business operations, professional communication, and financial-market research gives him a broader perspective when approaching technology projects and real-world requirements.",
+      "He is particularly interested in projects where technology meets practical applications, including AI, automation, IoT, software products, business solutions, and systems that solve real-world problems.",
+    ],
+
+    skillGroups: [
+      {
+        title: "Technical Development",
+        items: [
+          "Python",
+          "JavaScript",
+          "TypeScript",
+          "C/C++",
+          "React",
+          "Angular",
+          "Tailwind CSS",
+          "Node.js",
+          "Express.js",
+          "REST APIs",
+          "JWT",
+          "Authentication",
+          "MongoDB",
+          "SQL",
+          "Bash",
+        ],
+      },
+
+      {
+        title: "AI / Machine Learning",
+        items: [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "Deep Learning",
+          "Computer Vision",
+          "PyTorch",
+          "Scikit-learn",
+          "CNNs",
+          "EfficientNet",
+          "Transfer Learning",
+          "Image Classification",
+          "Dataset Preparation",
+          "Data Augmentation",
+          "Model Training",
+          "Model Evaluation",
+          "CUDA",
+          "GPU Computing",
+          "KNN",
+          "Pandas",
+          "NumPy",
+          "Matplotlib",
+        ],
+      },
+
+      {
+        title: "IoT / Embedded Systems",
+        items: [
+          "Arduino",
+          "ESP32",
+          "NodeMCU",
+          "Raspberry Pi",
+          "MQTT",
+          "Mosquitto",
+          "GSM",
+          "SIM800L",
+          "Wi-Fi",
+          "UART / Serial Communication",
+          "Sensors",
+          "Motors",
+          "Hardware-Software Integration",
+          "Automation",
+        ],
+      },
+
+      {
+        title: "Development & Infrastructure",
+        items: [
+          "Git",
+          "GitHub",
+          "Docker",
+          "WSL",
+          "Linux",
+          "npm",
+          "pnpm",
+          "Python Virtual Environments",
+          "Debugging",
+          "Development Environment Configuration",
+        ],
+      },
+
+      {
+        title: "UI / UX",
+        items: [
+          "Figma",
+          "Website Architecture",
+          "UI Design",
+          "UX Concepts",
+          "Responsive Design",
+          "Design Systems",
+          "Typography",
+          "Branding",
+          "Landing Pages",
+          "Component Design",
+          "SVG / Vector Concepts",
+        ],
+      },
+
+      {
+        title: "Business & Professional",
+        items: [
+          "Business Research",
+          "Product Thinking",
+          "Requirement Gathering",
+          "Business Documentation",
+          "Operational Thinking",
+          "Problem Solving",
+          "Legal Documentation",
+          "Legal Research",
+          "Professional Communication",
+          "Technical Documentation",
+          "Project Documentation",
+          "Research",
+          "Financial-Market Research",
+          "Analytical Thinking",
+          "Cross-Domain Problem Solving",
+        ],
+      },
+    ],
+
+    projects: [
+      {
+        title: "Vehicle Classification / Computer Vision",
+        description:
+          "Car and truck image classification with an unknown/other class, using PyTorch with EfficientNet-B0, transfer learning, data augmentation, training and validation pipelines, GPU acceleration, CUDA, AMP / GradScaler, and model evaluation.",
+        technologies: [
+          "PyTorch",
+          "EfficientNet-B0",
+          "Transfer Learning",
+          "Data Augmentation",
+          "GPU Acceleration",
+          "CUDA",
+          "AMP / GradScaler",
+        ],
+      },
+
+      {
+        title: "ESP32 Flame Detection & MQTT System",
+        description:
+          "Real-time flame sensor monitoring using ESP32 with Wi-Fi and MQTT, covering hardware-software integration for sensor communication.",
+        technologies: ["ESP32", "Flame Sensor", "Wi-Fi", "MQTT", "Mosquitto", "PubSubClient"],
+      },
+
+      {
+        title: "SIM800L SOS System",
+        description:
+          "SOS SMS system using Arduino Uno and SIM800L, covering GSM communication, AT commands, serial communication, and hardware troubleshooting.",
+        technologies: ["Arduino Uno", "SIM800L", "GSM", "AT Commands", "Serial Communication"],
+      },
+
+      {
+        title: "Embedded & IoT Systems",
+        description:
+          "A range of embedded and IoT projects using Arduino, ESP32, NodeMCU, and Raspberry Pi, involving sensors, motors, servo systems, GSM, MQTT, and Wi-Fi.",
+        technologies: ["Arduino", "ESP32", "NodeMCU", "Raspberry Pi", "Sensors", "MQTT"],
+      },
+
+      {
+        title: "Backend Authentication System",
+        description:
+          "Backend authentication system built with Node.js, Express, JWT, middleware, REST APIs, and MongoDB concepts, including backend debugging.",
+        technologies: ["Node.js", "Express", "JWT", "Authentication", "MongoDB", "REST APIs"],
+      },
+
+      {
+        title: "React / Full-Stack Web Development",
+        description:
+          "Full-stack web development projects using React, TypeScript, Tailwind CSS, Node.js, Express, and REST APIs with authentication and responsive UI.",
+        technologies: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "REST APIs"],
+      },
+
+      {
+        title: "NGO Website & Brand Design",
+        description:
+          "NGO website and brand design project covering website architecture, UI/UX, branding, typography, color systems, responsive layouts, and professional website presentation.",
+        technologies: ["Figma", "UI/UX", "Branding", "Typography", "Responsive Design"],
+      },
+
+      {
+        title: "Machine Learning Classification",
+        description:
+          "Machine learning classification project using Pandas, Scikit-learn, and KNN, covering label encoding, standard scaling, train/test split, confusion matrix, and classification reports.",
+        technologies: ["Pandas", "Scikit-learn", "KNN", "Label Encoding", "StandardScaler"],
+      },
+    ],
+
+    socials: [
+      { label: "GitHub", href: "https://github.com/shaikhfarhan10" },
+      { label: "LinkedIn", href: "#" },
+      { label: "Portfolio", href: "#" },
+      { label: "Email", href: "mailto:shaikhfarhancatlium@gmail.com" },
+    ],
+  },
+
+  {
+    slug: "harsh-salvi",
+
+    name: "Harsh S. Salvi",
+
+    role: "Co-Founder",
+
+    additionalRole: "Back-end & AI Developer · CMO",
+
+    summary:
+      "Co-Founder at CatLium working across backend development, AI, finance management, and marketing as the company's Chief Marketing Officer.",
+
+    bio: [
+      "Harsh is a technology enthusiast with a strong foundation across software and practical technology development. He works primarily in backend development and is currently exploring Generative AI through hands-on projects and structured learning.",
+      "At CatLium, Harsh contributes to backend systems, AI-driven initiatives, financial and expense management, and marketing operations. He also works with Git and GitHub for collaborative software development and enjoys taking on problems that require learning across different technical domains.",
+      "His technical interests span backend development, AI, frontend development, social media and content creation, and operational planning. Beyond engineering, his experience with finance management and marketing allows him to contribute from both technical and business perspectives.",
+      "Harsh is adaptable and continuously works on expanding his skill set. He enjoys taking on new challenges and applying technology to build practical and impactful solutions.",
+    ],
+
+    skillGroups: [
+      {
+        title: "Backend & Software Development",
+        items: [
+          "TypeScript",
+          "JavaScript",
+          "Java",
+          "Postman",
+          "MySQL",
+          "MongoDB",
+          "REST APIs",
+          "Backend Development",
+        ],
+      },
+
+      {
+        title: "AI & Development",
+        items: [
+          "Python",
+          "LangChain",
+          "Anaconda",
+          "Generative AI",
+          "AI Development",
+        ],
+      },
+
+      {
+        title: "Frontend",
+        items: ["HTML", "CSS", "JavaScript", "MEAN Stack"],
+      },
+
+      {
+        title: "Marketing & Creative",
+        items: [
+          "Social Media Management",
+          "Canva",
+          "Adobe Photoshop",
+          "InShot",
+          "DaVinci Resolve",
+        ],
+      },
+
+      {
+        title: "Operations & Finance",
+        items: [
+          "Financial Management",
+          "Expense Management",
+          "MS Excel",
+          "MyMoney",
+          "Notion",
+          "Calendar / Operations Planning",
+        ],
+      },
+
+      {
+        title: "Professional",
+        items: [
+          "Public Speaking",
+          "Git",
+          "GitHub",
+          "Team Collaboration",
+          "Problem Solving",
+          "Adaptability",
+        ],
+      },
+    ],
+
+    projects: [
+      {
+        title: "SAHER — Event Management System",
+        category: "Backend Development",
+        description:
+          "Contributed to developing an event management system for the SAHER NGO. The module enables users to create and manage Programs, Workshops, and Sessions, along with participant management.",
+        technologies: ["REST APIs", "Middleware", "Backend Development"],
+      },
+
+      {
+        title: "SAHER — Notice Management",
+        description:
+          "Contributed to developing a notice management feature that allows SAHER members to create and publish notices for upcoming activities, including custom dates and timings.",
+      },
+
+      {
+        title: "CatLium EduTech — Student Performance Management",
+        category: "AI Development",
+        description:
+          "Currently contributing to the EduTech project as an AI Developer, working on the Student Performance Management module. The work focuses on developing intelligent features for student performance analysis and exploring custom LLM-based features to make the module more adaptive and useful for educators and students.",
+        technologies: ["Python", "AI/ML", "Generative AI", "LLM concepts", "LangChain"],
+      },
+    ],
+
+    socials: [
+      { label: "GitHub", href: "https://github.com/HarshSalvi07" },
+      { label: "LinkedIn", href: "https://linkedin.com/in/Harsh-Salvi" },
+    ],
+  },
+
+  {
+    slug: "siddiqui-umme-habiba",
+
+    name: "Siddiqui Umme Habiba",
+
+    role: "Frontend Developer",
+
+    additionalRole: "Backend Experience",
+
+    summary:
+      "Frontend developer with a strong foundation in HTML, CSS, JavaScript, and Bootstrap, with additional experience in backend and database technologies. Currently expanding her skills while working on practical software projects.",
+
+    bio: [
+      "Siddiqui Umme Habiba is a software developer with a strong foundation in frontend web development. Her experience includes HTML, CSS, JavaScript, Bootstrap, and building responsive web interfaces with a focus on practical and user-friendly solutions.",
+      "Alongside frontend development, she has experience with backend and database technologies including PHP and MySQL, giving her an understanding of how frontend applications connect with server-side systems and data.",
+      "She also has experience with Python, Java, C++, data-oriented tools such as NumPy, Pandas, and Matplotlib, and development tools including Git and GitHub. She is currently expanding her knowledge of PostgreSQL while continuing to develop her software engineering skills.",
+      "At CatLium, her primary focus is frontend development, while her broader technical background allows her to understand and contribute across different parts of an application.",
+    ],
+
+    skillGroups: [
+      {
+        title: "Frontend",
+        items: [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Bootstrap",
+          "Responsive Web Design",
+          "UI Development",
+        ],
+      },
+
+      {
+        title: "Backend & Database",
+        items: [
+          "PHP",
+          "MySQL",
+          "Backend Development",
+          "Database Fundamentals",
+          "API Integration",
+        ],
+      },
+
+      {
+        title: "Programming & Data",
+        items: ["Python", "Java", "C++", "NumPy", "Pandas", "Matplotlib"],
+      },
+
+      {
+        title: "Tools",
+        items: ["Git", "GitHub", "Linux", "Canva"],
+      },
+
+      {
+        title: "Currently Learning",
+        items: ["PostgreSQL", "React"],
+      },
+    ],
+
+    projects: [
+      {
+        title: "CyberGuard App",
+        description: "Currently working on the CyberGuard App.",
+      },
+    ],
+
+    socials: [
+      { label: "GitHub", href: "https://github.com/habiba-tech" },
+      { label: "Email", href: "mailto:siddiquiummehabiba41@gmail.com" },
+    ],
+  },
 ]
 
 export function getTeamMember(slug: string) {

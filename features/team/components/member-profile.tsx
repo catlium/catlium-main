@@ -97,6 +97,49 @@ export function MemberProfile({ member }: MemberProfileProps) {
         </div>
       </div>
 
+      {member.projects && member.projects.length > 0 && (
+        <div className="mx-auto mt-20 max-w-5xl">
+          <h2 className="text-3xl font-black tracking-tight">
+            Selected Projects
+          </h2>
+
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
+            {member.projects.map((project) => (
+              <GlassCard key={project.title} className="p-8">
+                {project.category && (
+                  <span className="inline-flex rounded-full border border-primary/15 bg-primary/8 px-3 py-1 text-xs font-medium text-primary">
+                    {project.category}
+                  </span>
+                )}
+
+                <h3 className="mt-4 text-xl font-bold tracking-tight">
+                  {project.title}
+                </h3>
+
+                {project.description && (
+                  <p className="mt-3 leading-7 text-muted-foreground">
+                    {project.description}
+                  </p>
+                )}
+
+                {project.technologies && project.technologies.length > 0 && (
+                  <div className="mt-4 flex flex-wrap gap-2">
+                    {project.technologies.map((tech) => (
+                      <span
+                        key={tech}
+                        className="inline-flex rounded-full border border-border/60 bg-background/50 px-3 py-1.5 text-xs text-muted-foreground"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
+              </GlassCard>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="mx-auto mt-20 max-w-5xl">
         <h2 className="text-3xl font-black tracking-tight">Connect</h2>
 
