@@ -90,6 +90,85 @@ export const teamMembers: TeamMember[] = [
   },
 
   {
+    slug: "sachin-jaiswal",
+
+    name: "Sachin Jaiswal",
+
+    role: "Co-Founder & COO",
+
+    additionalRole: "Backend Developer",
+
+    summary:
+      "Co-Founder and COO of CatLium, contributing to backend systems, APIs, databases, and technical project implementation while also supporting project coordination, planning, and execution.",
+
+    bio: [
+      "I'm a Computer Science student with a strong interest in backend development and software engineering. At CatLium, I work on backend systems and contribute to different projects, with a focus on building APIs, working with databases, authentication, and developing reliable server-side applications.",
+      "I'm particularly interested in learning how large-scale systems work and enjoy exploring technologies across backend development, databases, cloud and deployment, and cybersecurity.",
+      "I've worked on multiple CatLium projects, primarily contributing to backend and technical implementation. My work has included designing and developing REST APIs, working with databases, implementing authentication and authorization, handling backend business logic, integrating Redis for caching, documenting APIs, and working with Docker-based development environments.",
+      "I've also contributed to project structure, debugging, and making backend systems more reliable and maintainable.",
+      "I'm interested in backend engineering, system design, cybersecurity, and learning new technologies. I enjoy understanding how things work under the hood and applying that knowledge while building real-world software. At CatLium, I also enjoy taking responsibility beyond just development and contributing to the planning and execution of projects.",
+    ],
+
+    skillGroups: [
+      {
+        title: "Backend Development",
+        items: [
+          "Node.js",
+          "TypeScript",
+          "Express.js",
+          "REST APIs",
+          "Authentication & Authorization",
+          "Backend Architecture",
+        ],
+      },
+
+      {
+        title: "Databases & Caching",
+        items: ["MongoDB", "Mongoose", "MySQL", "Redis", "Database Design"],
+      },
+
+      {
+        title: "Frameworks & Technologies",
+        items: [
+          "PHP",
+          "Laravel",
+          "Zod",
+          "Basic Machine Learning",
+          "Cybersecurity",
+        ],
+      },
+
+      {
+        title: "Development & Infrastructure",
+        items: [
+          "Docker",
+          "Docker Compose",
+          "Git",
+          "GitHub",
+          "OpenAPI",
+          "API Documentation",
+        ],
+      },
+    ],
+
+    projects: [
+      {
+        title: "CatLium Projects & Contributions",
+        description:
+          "Has contributed to multiple CatLium projects, primarily focusing on backend and technical implementation. His work includes designing and developing REST APIs, working with databases, implementing authentication and authorization, handling backend business logic, integrating Redis for caching, documenting APIs, working with Docker-based development environments, debugging, and improving backend reliability and maintainability.",
+      },
+    ],
+
+    socials: [
+      { label: "GitHub", href: "https://github.com/sachindjaiswal" },
+      {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/sachin-jaiswal-1b72b72b7",
+      },
+    ],
+  },
+
+  {
     slug: "shaikh-farhan",
 
     name: "Shaikh Farhan",
@@ -254,49 +333,95 @@ export const teamMembers: TeamMember[] = [
         title: "ESP32 Flame Detection & MQTT System",
         description:
           "Real-time flame sensor monitoring using ESP32 with Wi-Fi and MQTT, covering hardware-software integration for sensor communication.",
-        technologies: ["ESP32", "Flame Sensor", "Wi-Fi", "MQTT", "Mosquitto", "PubSubClient"],
+        technologies: [
+          "ESP32",
+          "Flame Sensor",
+          "Wi-Fi",
+          "MQTT",
+          "Mosquitto",
+          "PubSubClient",
+        ],
       },
 
       {
         title: "SIM800L SOS System",
         description:
           "SOS SMS system using Arduino Uno and SIM800L, covering GSM communication, AT commands, serial communication, and hardware troubleshooting.",
-        technologies: ["Arduino Uno", "SIM800L", "GSM", "AT Commands", "Serial Communication"],
+        technologies: [
+          "Arduino Uno",
+          "SIM800L",
+          "GSM",
+          "AT Commands",
+          "Serial Communication",
+        ],
       },
 
       {
         title: "Embedded & IoT Systems",
         description:
           "A range of embedded and IoT projects using Arduino, ESP32, NodeMCU, and Raspberry Pi, involving sensors, motors, servo systems, GSM, MQTT, and Wi-Fi.",
-        technologies: ["Arduino", "ESP32", "NodeMCU", "Raspberry Pi", "Sensors", "MQTT"],
+        technologies: [
+          "Arduino",
+          "ESP32",
+          "NodeMCU",
+          "Raspberry Pi",
+          "Sensors",
+          "MQTT",
+        ],
       },
 
       {
         title: "Backend Authentication System",
         description:
           "Backend authentication system built with Node.js, Express, JWT, middleware, REST APIs, and MongoDB concepts, including backend debugging.",
-        technologies: ["Node.js", "Express", "JWT", "Authentication", "MongoDB", "REST APIs"],
+        technologies: [
+          "Node.js",
+          "Express",
+          "JWT",
+          "Authentication",
+          "MongoDB",
+          "REST APIs",
+        ],
       },
 
       {
         title: "React / Full-Stack Web Development",
         description:
           "Full-stack web development projects using React, TypeScript, Tailwind CSS, Node.js, Express, and REST APIs with authentication and responsive UI.",
-        technologies: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "REST APIs"],
+        technologies: [
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Node.js",
+          "Express",
+          "REST APIs",
+        ],
       },
 
       {
         title: "NGO Website & Brand Design",
         description:
           "NGO website and brand design project covering website architecture, UI/UX, branding, typography, color systems, responsive layouts, and professional website presentation.",
-        technologies: ["Figma", "UI/UX", "Branding", "Typography", "Responsive Design"],
+        technologies: [
+          "Figma",
+          "UI/UX",
+          "Branding",
+          "Typography",
+          "Responsive Design",
+        ],
       },
 
       {
         title: "Machine Learning Classification",
         description:
           "Machine learning classification project using Pandas, Scikit-learn, and KNN, covering label encoding, standard scaling, train/test split, confusion matrix, and classification reports.",
-        technologies: ["Pandas", "Scikit-learn", "KNN", "Label Encoding", "StandardScaler"],
+        technologies: [
+          "Pandas",
+          "Scikit-learn",
+          "KNN",
+          "Label Encoding",
+          "StandardScaler",
+        ],
       },
     ],
 
@@ -414,7 +539,13 @@ export const teamMembers: TeamMember[] = [
         category: "AI Development",
         description:
           "Currently contributing to the EduTech project as an AI Developer, working on the Student Performance Management module. The work focuses on developing intelligent features for student performance analysis and exploring custom LLM-based features to make the module more adaptive and useful for educators and students.",
-        technologies: ["Python", "AI/ML", "Generative AI", "LLM concepts", "LangChain"],
+        technologies: [
+          "Python",
+          "AI/ML",
+          "Generative AI",
+          "LLM concepts",
+          "LangChain",
+        ],
       },
     ],
 
@@ -422,6 +553,87 @@ export const teamMembers: TeamMember[] = [
       { label: "GitHub", href: "https://github.com/HarshSalvi07" },
       { label: "LinkedIn", href: "https://linkedin.com/in/Harsh-Salvi" },
     ],
+  },
+
+  {
+    slug: "shaikh-arshad",
+
+    name: "Shaikh Arshad",
+
+    role: "Co-Founder & Backend Developer",
+
+    additionalRole: "Video Editor & Poster Designer",
+
+    summary:
+      "Co-Founder and backend developer at CatLium, contributing to server-side systems, APIs, database integration, and backend functionality while also supporting the company's digital presence through video editing and creative content.",
+
+    bio: [
+      "Arshad is passionate about building reliable backend systems and solving technical problems through practical development. He works on server-side architecture, APIs, database integration, and overall backend functionality across the company's products.",
+      "Alongside development, he contributes to CatLium through video editing and content creation, helping transform ideas into engaging and polished visual content. This combination of technical and creative skills allows him to contribute to both the product and the company's digital presence.",
+      "As a Co-Founder, Arshad is continuously learning, experimenting with new technologies, and taking on challenges that help the startup grow. He enjoys building practical solutions, improving his technical skills, and contributing wherever his expertise can create value.",
+      "Shaikh Arshad has experience across backend development, FastAPI, Python, SQLAlchemy, MySQL, REST APIs, JWT authentication, React, TypeScript, Tailwind CSS, Git, and GitHub. He also works with video editing and content creation, combining technical development with creative skills.",
+    ],
+
+    skillGroups: [
+      {
+        title: "Backend & APIs",
+        items: [
+          "Node.js",
+          "Express.js",
+          "FastAPI",
+          "REST APIs",
+          "Authentication & Authorization",
+          "Python",
+        ],
+      },
+
+      {
+        title: "Databases & Data",
+        items: ["MongoDB", "MySQL", "SQLAlchemy"],
+      },
+
+      {
+        title: "Frontend & Programming",
+        items: [
+          "React",
+          "TypeScript",
+          "JavaScript",
+          "Angular",
+          "Tailwind CSS",
+          "C++",
+        ],
+      },
+
+      {
+        title: "Development Tools",
+        items: ["Git", "Postman"],
+      },
+
+      {
+        title: "Creative Tools",
+        items: [
+          "InShot",
+          "DaVinci Resolve",
+          "Canva",
+          "Alight Motion",
+          "Clipchamp",
+        ],
+      },
+    ],
+
+    projects: [
+      {
+        title: "SAHER — Reimbursement & Payroll Management",
+        description:
+          "Worked on a Reimbursement & Payroll Management System designed to streamline employee expense claims and payroll operations. The project includes managing reimbursement requests, tracking expenses, maintaining financial records, and supporting payroll-related processes. His role focuses on developing backend functionality, handling data and business logic, and contributing to a reliable system that makes financial and employee management more organized and efficient.",
+      },
+
+      {
+        title: "EduTech",
+      },
+    ],
+
+    socials: [],
   },
 
   {

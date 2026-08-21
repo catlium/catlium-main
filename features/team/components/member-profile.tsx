@@ -30,7 +30,9 @@ function SocialIcon({ label }: { label: string }) {
 }
 
 export function MemberProfile({ member }: MemberProfileProps) {
-  const roleLine = [member.role, member.additionalRole].filter(Boolean).join(" · ")
+  const roleLine = [member.role, member.additionalRole]
+    .filter(Boolean)
+    .join(" · ")
 
   return (
     <Section className="pt-36 pb-24 md:pb-32">
@@ -140,29 +142,31 @@ export function MemberProfile({ member }: MemberProfileProps) {
         </div>
       )}
 
-      <div className="mx-auto mt-20 max-w-5xl">
-        <h2 className="text-3xl font-black tracking-tight">Connect</h2>
+      {member.socials.length > 0 && (
+        <div className="mx-auto mt-20 max-w-5xl">
+          <h2 className="text-3xl font-black tracking-tight">Connect</h2>
 
-        <div className="mt-8 flex flex-wrap gap-4">
-          {member.socials.map((social) => {
-            const isMail = social.href.startsWith("mailto:")
+          <div className="mt-8 flex flex-wrap gap-4">
+            {member.socials.map((social) => {
+              const isMail = social.href.startsWith("mailto:")
 
-            return (
-              <a
-                key={social.label}
-                href={social.href}
-                target={isMail ? undefined : "_blank"}
-                rel={isMail ? undefined : "noreferrer"}
-                className="inline-flex items-center gap-2 rounded-xl border border-border/60 bg-card/50 px-5 py-3 text-sm font-medium transition-all hover:border-primary/30 hover:text-primary"
-              >
-                <SocialIcon label={social.label} />
+              return (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  target={isMail ? undefined : "_blank"}
+                  rel={isMail ? undefined : "noreferrer"}
+                  className="inline-flex items-center gap-2 rounded-xl border border-border/60 bg-card/50 px-5 py-3 text-sm font-medium transition-all hover:border-primary/30 hover:text-primary"
+                >
+                  <SocialIcon label={social.label} />
 
-                {social.label}
-              </a>
-            )
-          })}
+                  {social.label}
+                </a>
+              )
+            })}
+          </div>
         </div>
-      </div>
+      )}
     </Section>
   )
 }
